@@ -28,3 +28,5 @@ Installiert den Supervisor
 
     sudo curl -Lo installer.sh https://raw.githubusercontent.com/home-assistant/supervised-installer/master/installer.sh
     sudo bash installer.sh
+***
+http://localhost:8123
